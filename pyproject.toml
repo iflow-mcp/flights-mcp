@@ -1,5 +1,5 @@
 [project]
-name = "flights-mcp"
+name = "iflow-mcp_flights-mcp"
 version = "0.1.0"
 description = "Flight search MCP server using Duffel API"
 requires-python = ">=3.10"
